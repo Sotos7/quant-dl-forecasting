@@ -216,3 +216,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# vs code
+.vscode/
+
+# datasets and reports
+data/
+reports/
+
+# models
+models/
